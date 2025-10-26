@@ -1,0 +1,9 @@
+streamlit
+python-chess
+pyrebase
+streamlit-autorefresh
+streamlit
+pyrebase4
+firebase-admin
+gcloud
+
